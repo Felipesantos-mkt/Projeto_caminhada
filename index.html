@@ -6,7 +6,7 @@
 <title>Caminhada com Deus — Seu Plano Personalizado</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --cream:#F5F0E5;
@@ -23,7 +23,7 @@
     --warning-bg:#EFE2C8;
   }
   *{box-sizing:border-box;}
-  html,body{margin:0;padding:0;}
+  html,body{margin:0;padding:0;overflow-x:hidden;max-width:100%;}
   body{
     background-color:var(--cream);
     background-image:radial-gradient(rgba(59,50,38,0.05) 1px, transparent 1px);
@@ -32,9 +32,11 @@
     font-family:'Montserrat',sans-serif;
     min-height:100vh;
     line-height:1.55;
+    word-wrap:break-word;
+    overflow-wrap:break-word;
   }
-  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--ink);margin:0 0 12px;}
-  h2{font-size:26px;line-height:1.28;}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:700;color:var(--ink);margin:0 0 12px;}
+  h2{font-size:26px;line-height:1.28;font-weight:700;}
   p{margin:0 0 12px;}
 
   /* Barra de progresso fixa no topo (mesma posição do concorrente) */
@@ -135,7 +137,7 @@
 
   .hero-photo{width:100%;border-radius:14px;display:block;margin:18px 0;object-fit:cover;max-height:380px;}
   .bridge-photo{width:100%;border-radius:14px;display:block;margin:18px 0;object-fit:cover;max-height:260px;}
-  .callout-photo{width:60px;height:60px;object-fit:contain;display:block;margin:0 auto 10px;}
+  .callout-photo{width:96px;height:96px;object-fit:contain;display:block;margin:0 auto 12px;}
   .bonus-header-photo{width:44px;height:44px;object-fit:contain;vertical-align:middle;margin-right:8px;}
 
   /* Placeholders de imagem (bridges, loading) — ainda usados onde não há foto real */
@@ -267,6 +269,15 @@
   .placeholder-note{
     background:#FBE9D8;border:1px dashed var(--gold);border-radius:10px;padding:12px 14px;
     font-size:11.5px;color:#8A5A22;margin-top:18px;
+  }
+
+  /* Segurança para telas bem estreitas — evita texto colado na borda */
+  @media (max-width:420px){
+    .page{padding-left:16px;padding-right:16px;}
+    .age-grid, .bonus-grid, .bridge-grid{grid-template-columns:1fr;}
+    .timer-big{font-size:36px;}
+    .price-new{font-size:30px;}
+    h2{font-size:22px;}
   }
 </style>
 </head>
@@ -410,9 +421,9 @@ function render(stepId){
 
     case "landing": {
       stepContent.innerHTML = `
-        <img class="hero-photo" src="jesus.jpg" alt="Jesus" />
         <h2>E se 20 minutos de caminhada por dia pudessem transformar a área da sua vida que mais pesa agora?</h2>
         <p class="subtitle">Em poucos cliques, vamos montar seu plano personalizado de 40 dias de oração — pra sua saúde, seu casamento, seus filhos, suas finanças, seu propósito ou sua paz interior.</p>
+        <img class="hero-photo" src="jesus.jpg" alt="Jesus" />
         <ul class="bullets">
           <li><span class="tick">✓</span> Funciona pra qualquer fase que você está vivendo agora</li>
           <li><span class="tick">✓</span> Só caminhar e ouvir — sem roteiro, sem culpa se errar</li>
@@ -592,8 +603,8 @@ function render(stepId){
         <h2>O que suas respostas revelaram sobre você</h2>
         <p style="font-size:14.5px;">Você carrega mais do que deveria — e mesmo assim continua tentando, na fé, na família, na vida. Isso já diz muito sobre quem você é.</p>
         <div class="callout" style="text-align:center;">
-          <img class="callout-photo" src="bible.jpg" alt="Bíblia" />
-          Na Bíblia, o número 40 marca tempos de preparo e virada: os 40 dias de Jesus no deserto, os 40 anos da caminhada de Moisés, os 40 dias de Elias até ouvir a voz de Deus. Esse número sempre representa um período de purificação e transformação.
+          <img class="callout-photo" src="bible.png" alt="Bíblia" />
+          <b><em>Na Bíblia, o número 40 marca tempos de preparo e virada: os 40 dias de Jesus no deserto, os 40 anos da caminhada de Moisés, os 40 dias de Elias até ouvir a voz de Deus. Esse número sempre representa um período de purificação e transformação.</em></b>
         </div>
         <p style="font-size:14.5px;">A Caminhada com Deus foi construída sobre esse princípio: 40 áudios guiados, com foco especial em ${a.dorRef}, feitos pra te acompanhar enquanto você caminha, ouve e entrega.</p>
         <ul class="bullets">
@@ -736,7 +747,7 @@ function render(stepId){
           <div class="specialist-quote">"${ESPECIALISTA.frase}"</div>
         </div>
 
-        <h3 style="margin-top:8px;font-size:19px;display:flex;align-items:center;"><img class="bonus-header-photo" src="bible.jpg" alt="">🎁 Bônus exclusivos inclusos hoje</h3>
+        <h3 style="margin-top:8px;font-size:19px;display:flex;align-items:center;"><img class="bonus-header-photo" src="bible.png" alt="">🎁 Bônus exclusivos inclusos hoje</h3>
         <div class="bonus-grid">
           <div class="bonus-card"><div class="b-icon">🗺️</div><div class="b-title">Guia Inicial da Caminhada</div><div class="b-desc">Como preparar corpo e coração antes de cada sessão.</div><div class="b-price"><span class="old">R$27</span><span class="free">Grátis</span></div></div>
           <div class="bonus-card"><div class="b-icon">⏱️</div><div class="b-title">Rastreador de Caminhada</div><div class="b-desc">Acompanhe tempo e constância a cada sessão.</div><div class="b-price"><span class="old">R$17</span><span class="free">Grátis</span></div></div>
