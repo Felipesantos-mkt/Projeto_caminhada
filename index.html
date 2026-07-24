@@ -367,11 +367,11 @@ const GENERAL_TESTIMONIALS = [
   {label:"Quem voltou a se sentir forte 💪", name:"Larissa", text:"22:14 e eu ainda caminhando, ainda orando. Nunca pensei que 40 dias passariam tão rápido — nem que eu ia sentir tanta falta quando acabasse."}
 ];
 
-/* Placeholder — troque pelo nome, foto e bio reais da especialista */
+/* Foto ainda é placeholder — nome já atualizado. Ajuste a bio/frase se quiser algo mais específico da história dela */
 const ESPECIALISTA = {
-  nome:"[Nome da Especialista]",
-  bio:"[1–2 frases sobre quem ela é, sua conexão com o tema e por que criou esse método.]",
-  frase:"[Uma frase pessoal e acolhedora dela sobre por que esse projeto existe.]"
+  nome:"Jack Lira",
+  bio:"Jack Lira é criadora de conteúdo cristão e responsável por levar a Caminhada com Deus a milhares de mulheres — unindo fé, movimento e cuidado interior em um só lugar.",
+  frase:"Eu vivi cada uma dessas caminhadas antes de te convidar pra viver a sua. Vem comigo."
 };
 
 /* ======================================================
@@ -750,7 +750,7 @@ function render(stepId){
         <p style="font-size:13px;color:var(--ink-soft);text-align:center;">Tudo em um só lugar: sua caminhada diária, suas orações, seu diário e seu progresso.</p>
 
         <div class="specialist-block">
-          <div class="specialist-photo">${FACE_ICON}</div>
+          <div class="specialist-photo"><img src="jack-lira.jpg" alt="Jack Lira" style="width:100%;height:100%;object-fit:cover;object-position:center 35%;border-radius:50%;"></div>
           <h3>Quem está com você nessa caminhada</h3>
           <div class="specialist-name">${ESPECIALISTA.nome}</div>
           <div class="specialist-bio">${ESPECIALISTA.bio}</div>
@@ -789,7 +789,7 @@ function render(stepId){
         <p class="lock-note">🔒 Checkout seguro · Acesso imediato · Garantia de 7 dias</p>
 
         <div class="placeholder-note">
-          ⚠️ Ainda faltam ajustar: (1) preencha o bloco "Quem está com você nessa caminhada" com o nome, foto e bio reais da especialista; (2) os "phones" e o player de áudio são mockups ilustrativos — troque por prints reais do produto e pelo áudio de amostra de verdade.
+          ⚠️ Ainda falta ajustar: os "phones" e o player de áudio são mockups ilustrativos — troque por prints reais do produto e pelo áudio de amostra de verdade.
         </div>
       `;
 
