@@ -706,7 +706,7 @@ function render(stepId){
         <div class="price-row"><span class="price-old">R$97</span><span class="price-new">R$29</span></div>
         <p class="price-note">Pagamento único. Acesso vitalício. Sem assinaturas.</p>
         <button class="btn-primary btn-pulse" id="ctaTop">Quero meu plano personalizado por R$29 →</button>
-        <p class="lock-note">🔒 Checkout seguro · Garantia de 30 dias ou seu dinheiro de volta</p>
+        <p class="lock-note">🔒 Checkout seguro · Garantia de 7 dias ou seu dinheiro de volta</p>
 
         <h3 style="margin-top:30px;font-size:19px;">Ouça um trecho antes de decidir</h3>
         <p class="subtitle" style="font-style:italic;">Dia 1: Entregando o coração — Abertura</p>
@@ -768,18 +768,18 @@ function render(stepId){
         <div id="faqList"></div>
 
         <div class="guarantee">
-          <div class="circle-num"><span class="n">30</span><span class="l">dias</span></div>
-          <h3>Garantia de 30 dias ou seu dinheiro de volta</h3>
-          <p>Siga o plano por 30 dias. Se não sentir diferença na sua vida espiritual, devolvemos 100% do seu dinheiro. A decisão é sua. O risco é nosso.</p>
+          <div class="circle-num"><span class="n">7</span><span class="l">dias</span></div>
+          <h3>Garantia de 7 dias ou seu dinheiro de volta</h3>
+          <p>Siga o plano por 7 dias. Se não sentir diferença na sua vida espiritual, devolvemos 100% do seu dinheiro. A decisão é sua. O risco é nosso.</p>
         </div>
 
         <div class="price-row"><span class="price-old">R$97</span><span class="price-new">R$29</span></div>
         <p class="price-note">Pagamento único. Acesso vitalício. Comece hoje.</p>
         <button class="btn-primary btn-pulse" id="ctaBottom">Começar minha Caminhada com Deus hoje →</button>
-        <p class="lock-note">🔒 Checkout seguro · Acesso imediato · Garantia de 30 dias</p>
+        <p class="lock-note">🔒 Checkout seguro · Acesso imediato · Garantia de 7 dias</p>
 
         <div class="placeholder-note">
-          ⚠️ Placeholders nesta página: (1) os 3 botões de CTA disparam um alerta — troque pelo link real da Yampi; (2) as imagens (herói, caminhada, foto da especialista) são ícones — substitua por fotos próprias ou licenciadas; (3) preencha o bloco "Quem está com você nessa caminhada" com o nome, foto e bio reais da especialista; (4) os "phones" e o player de áudio são mockups ilustrativos — troque por prints reais do produto e pelo áudio de amostra de verdade.
+          ⚠️ Ainda faltam ajustar: (1) preencha o bloco "Quem está com você nessa caminhada" com o nome, foto e bio reais da especialista; (2) os "phones" e o player de áudio são mockups ilustrativos — troque por prints reais do produto e pelo áudio de amostra de verdade.
         </div>
       `;
 
@@ -837,9 +837,10 @@ function render(stepId){
       });
 
       // CTAs (placeholder — trocar pelo link real de checkout)
+      const CHECKOUT_URL = "https://pay.kiwify.com.br/Hs4TJHL";
       stepContent.querySelectorAll("#ctaTop, #ctaBonus, #ctaBottom").forEach(btn=>{
         btn.addEventListener("click", ()=>{
-          alert("Troque este alerta pelo redirecionamento real ao checkout (Yampi).");
+          window.location.href = CHECKOUT_URL;
         });
       });
       break;
