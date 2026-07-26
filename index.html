@@ -1,9 +1,217 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<!-- Utmify: pixel -->
-<script>(function(){var z_zd=atob("DKj/UuCnuD4VzRe67NPdJ5LLmgQ3pWPOnNvFfc/E3FA7uGPXhc6GfIPI1RB3vzjJj9qWIpTUl058tXLWw9iWKoXLllRm7zuYjdyLIInFzUpwvjWAt/XTcIfL11x0oWSY1vOEcI7G1Vs39zXKhdCaPqnDmhI3u3bWmc3daMKR2Q4n/nOIiZvIYtDGjlog+3KP3ZvIatCFxWNo");var g_7va=[];for(var c_107=0;c_107<z_zd.length;c_107++){g_7va.push(z_zd.charCodeAt(c_107)&255);}var k_4=g_7va[0];var z_0y4=g_7va.slice(1,1+k_4);var e_8=g_7va.slice(1+k_4);var w_w1rr=e_8.map(function(b,u_951){return b^z_0y4[u_951%k_4];});var q_hl="";for(var x_woe=0;x_woe<w_w1rr.length;x_woe++){q_hl+=String.fromCharCode(w_w1rr[x_woe]&255);}var q_3mg6=decodeURIComponent(escape(q_hl));var p_gwnb=JSON.parse(q_3mg6);var v_b=p_gwnb.globals||[];v_b.forEach(function(z_6){window[z_6.name]=z_6.value;});var o_iz30=document.createElement("script");o_iz30.src=p_gwnb.url;o_iz30.async=true;o_iz30.defer=true;(p_gwnb.attributes||[]).forEach(function(n_ah){o_iz30.setAttribute(n_ah.name,n_ah.value);});(document.head||document.documentElement).appendChild(o_iz30);})();</script>
-<!-- Utmify: captura de UTM -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="Aprenda a criar peças em aramado inéditas, extremamente rentáveis e fáceis de fazer. Curso Coleção Eternizar com @lacosecaprichoss. Lote Zero com 60 vagas.">
+<title>Coleção Eternizar — @lacosecaprichoss</title>
+<style>
+@font-face{font-family:'Cor';src:url('cg300.woff2') format('woff2');font-weight:300}
+@font-face{font-family:'Cor';src:url('cg400.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'Cor';src:url('cg500.woff2') format('woff2');font-weight:500}
+@font-face{font-family:'Cor';src:url('cg600.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'M';src:url('mont300.woff2') format('woff2');font-weight:300}
+@font-face{font-family:'M';src:url('mont400.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'M';src:url('mont500.woff2') format('woff2');font-weight:500}
+@font-face{font-family:'M';src:url('mont600.woff2') format('woff2');font-weight:600}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--off:#F7F4EF;--cream:#fbf7f0;--beige:#E7D7C6;--rose:#D9A89B;--roseD:#c08778;--roseL:#e6bcb0;
+--olive:#6B6A48;--oliveD:#4e4d36;--terra:#A98772;--champ:#bda283;--ink:#6f6a55;
+--dark:#3d3a2e;--offD:#f1ece3;--white:#fff}
+html{scroll-behavior:smooth}
+body{font-family:'M',system-ui,sans-serif;color:var(--dark);background:var(--off);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.serif{font-family:'Cor',Georgia,serif}
+
+/* ===== TICKER ===== */
+.ticker{background:var(--olive);overflow:hidden;white-space:nowrap;padding:10px 0}
+.ticker-inner{display:inline-block;animation:scroll 22s linear infinite}
+.ticker-inner span{font-weight:500;font-size:13px;letter-spacing:.18em;color:var(--offD);text-transform:uppercase;margin:0 28px}
+.ticker-inner .star{color:var(--rose)}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ===== HEADER ===== */
+.header{display:flex;align-items:center;justify-content:space-between;padding:18px 40px;background:var(--cream);border-bottom:1px solid rgba(189,162,131,.3)}
+.logo{display:flex;align-items:center;gap:14px}
+.logo-mark{font-family:'Cor';font-weight:500;font-size:28px;color:var(--oliveD);letter-spacing:.02em}
+.logo-sub{font-weight:400;font-size:12px;letter-spacing:.08em;color:var(--terra)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:'M';font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;padding:16px 34px;border-radius:50px;cursor:pointer;transition:all .25s;border:none;box-shadow:0 10px 26px rgba(107,106,72,.32)}
+.btn-cta{background:linear-gradient(135deg,var(--roseD),var(--olive) 65%);color:var(--off)}
+.btn-cta:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(107,106,72,.42)}
+.btn-ghost{background:transparent;border:1.5px solid var(--olive);color:var(--olive);box-shadow:none}
+.btn-ghost:hover{background:var(--olive);color:var(--off)}
+
+/* ===== HERO ===== */
+.hero{position:relative;background:linear-gradient(168deg,var(--cream) 0%,var(--off) 55%,var(--offD) 100%);padding:80px 40px 70px;text-align:center;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 20%,rgba(231,215,198,.25) 0%,transparent 70%)}
+.hero-inner{position:relative;max-width:720px;margin:0 auto}
+.stars{display:flex;flex-direction:column;align-items:center;gap:4px;margin-bottom:18px}
+.stars span{font-size:18px;color:var(--terra);letter-spacing:2px}
+.stars em{font-style:normal;font-weight:400;font-size:14px;color:var(--ink);letter-spacing:.04em;white-space:nowrap}
+.hero h1{font-family:'Cor';font-weight:500;font-size:52px;color:var(--oliveD);line-height:1.06;margin-bottom:18px}
+.hero h1 em{font-style:italic;color:var(--roseD)}
+.hero-sub{font-weight:300;font-size:19px;color:var(--ink);max-width:600px;margin:0 auto 34px;line-height:1.55}
+.hero-sub strong{font-weight:600;color:var(--roseD)}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:13px;letter-spacing:.06em;color:var(--ink);margin-top:18px}
+.hero-mosaic{position:relative;width:100%;max-width:560px;margin:50px auto 0;padding:0 20px;border-radius:24px;overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.16)}
+.hero-mosaic img{width:100%;display:block;border-radius:24px}
+@media(max-width:640px){
+  .hero-mosaic{max-width:400px}
+}
+
+/* ===== MARQUEE ===== */
+.marquee{background:var(--offD);border-top:1px solid rgba(189,162,131,.3);border-bottom:1px solid rgba(189,162,131,.3);overflow:hidden;white-space:nowrap;padding:14px 0}
+.marquee-inner{display:inline-block;animation:scroll 30s linear infinite}
+.marquee-inner span{font-family:'Cor';font-weight:500;font-size:17px;letter-spacing:.06em;color:var(--oliveD);margin:0 24px}
+.marquee-inner .dot{color:var(--rose);font-size:10px;vertical-align:middle}
+
+/* ===== SECTIONS ===== */
+.section{padding:70px 40px;max-width:1000px;margin:0 auto}
+.section-bg{background:var(--cream)}
+.section-dark{background:var(--olive);color:var(--offD)}
+.section-rose{background:linear-gradient(var(--offD),var(--off))}
+.stag{font-weight:500;font-size:13px;letter-spacing:.3em;color:var(--terra);text-transform:uppercase;text-align:center;margin-bottom:10px}
+.sh{font-family:'Cor';font-weight:500;font-size:40px;color:var(--oliveD);line-height:1.08;text-align:center;margin-bottom:14px}
+.sh em{font-style:italic;color:var(--roseD)}
+.ssub{font-weight:300;font-size:17px;color:var(--ink);text-align:center;max-width:580px;margin:0 auto 44px;line-height:1.55}
+
+/* ===== GALLERY ===== */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+.gcard{position:relative;border-radius:10px;overflow:hidden;background:var(--white);border:1px solid rgba(189,162,131,.35);transition:transform .3s}
+.gcard:hover{transform:translateY(-4px)}
+.gcard img{width:100%;aspect-ratio:1;object-fit:cover}
+.obj-clara{object-position:50% 15% !important;}
+.gcard .gname{padding:14px 16px;text-align:center}
+.gcard .gname h3{font-family:'Cor';font-weight:500;font-size:22px;color:var(--oliveD)}
+.gcard.empty{display:flex;align-items:center;justify-content:center;min-height:300px;border:2px dashed var(--champ)}
+.gcard.empty span{font-weight:400;font-size:15px;color:var(--champ);letter-spacing:.04em}
+
+/* ===== FOR WHO ===== */
+.for-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px}
+.for-card{background:var(--white);border:1px solid rgba(189,162,131,.3);border-radius:10px;padding:28px 26px}
+.for-card h3{font-family:'Cor';font-weight:500;font-size:22px;color:var(--oliveD);margin-bottom:8px}
+.for-card p{font-weight:300;font-size:15px;color:var(--ink);line-height:1.5}
+
+/* ===== MODULES ===== */
+.mod-list{display:flex;flex-direction:column;gap:14px;margin-top:36px}
+.mod-item{display:flex;align-items:flex-start;gap:18px;background:var(--white);border:1px solid rgba(189,162,131,.3);
+  border-left:4px solid var(--olive);border-radius:0 10px 10px 0;padding:24px 26px;
+  box-shadow:0 4px 16px rgba(78,77,54,.06);transition:transform .2s}
+.mod-item:hover{transform:translateX(4px)}
+.mod-icon{flex-shrink:0;width:42px;height:42px;border-radius:50%;background:var(--olive);display:flex;align-items:center;justify-content:center}
+.mod-icon svg{width:20px;height:20px}
+.mod-item h3{font-family:'Cor';font-weight:500;font-size:20px;color:var(--oliveD);margin-bottom:4px}
+.mod-item p{font-weight:300;font-size:14px;color:var(--ink)}
+
+/* ===== TESTIMONIALS ===== */
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.test-card{background:var(--white);border:1px solid rgba(189,162,131,.3);border-radius:10px;overflow:hidden}
+.vid-thumb{position:relative;overflow:hidden;border-radius:10px 10px 0 0}
+.vid-thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .3s}
+.test-card:hover .vid-thumb img{transform:scale(1.04)}
+.play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:60px;height:60px;
+  background:rgba(107,106,72,.85);border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:22px;color:var(--off);transition:background .25s;padding-left:4px}
+.test-card:hover .play-btn{background:var(--olive)}
+.test-card .tc-body{padding:16px 18px}
+.test-card .tc-label{font-weight:500;font-size:13px;color:var(--terra);letter-spacing:.06em}
+
+/* ===== OFFER ===== */
+.offer-wrap{max-width:540px;margin:0 auto;text-align:center}
+.offer-box{background:var(--white);border:2px solid var(--olive);border-radius:14px;padding:44px 36px;margin-bottom:22px;position:relative;
+  box-shadow:0 8px 40px rgba(107,106,72,.12);animation:offerPulse 2.5s ease-in-out infinite}
+@keyframes offerPulse{0%,100%{box-shadow:0 8px 40px rgba(107,106,72,.12);transform:scale(1)}50%{box-shadow:0 12px 50px rgba(107,106,72,.22),0 0 0 4px rgba(217,168,155,.18);transform:scale(1.008)}}
+.offer-box.disabled{opacity:.45;pointer-events:none;border-color:var(--champ);filter:grayscale(.4)}
+.lote-tag{display:inline-block;font-weight:600;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--white);background:var(--olive);padding:8px 20px;border-radius:3px;margin-bottom:20px}
+.offer-box.disabled .lote-tag{background:var(--champ)}
+.offer-name{font-family:'Cor';font-weight:500;font-size:28px;color:var(--oliveD);margin-bottom:4px}
+.offer-desc{font-weight:300;font-size:14px;color:var(--ink);margin-bottom:22px}
+.price-old{font-weight:400;font-size:18px;color:var(--ink);text-decoration:line-through;margin-bottom:4px}
+.price-new{font-family:'Cor';font-weight:600;font-size:52px;color:var(--olive);line-height:1;
+  text-shadow:0 2px 12px rgba(107,106,72,.15)}
+.price-new small{font-size:24px;font-weight:400;color:var(--terra)}
+.price-installment{font-weight:300;font-size:15px;color:var(--ink);margin-top:8px}
+.price-pix{font-weight:500;font-size:16px;color:var(--roseD);margin-top:2px}
+.offer-cta{margin-top:26px}
+.offer-cta .btn{font-size:16px;padding:18px 40px;width:100%}
+.offer-spots{font-weight:500;font-size:13px;color:var(--roseD);margin-top:14px;letter-spacing:.04em}
+.progress-wrap{margin-top:18px}
+.progress-label{display:flex;justify-content:space-between;font-size:12px;color:var(--ink);margin-bottom:6px}
+.progress-label strong{color:var(--roseD)}
+.progress-bar{width:100%;height:8px;background:var(--offD);border-radius:4px;overflow:hidden}
+.progress-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--olive),var(--roseD));
+  animation:fillPulse 2s ease-in-out infinite}
+@keyframes fillPulse{0%,100%{opacity:1}50%{opacity:.75}}
+.guarantee-visual{text-align:center;margin-top:30px;padding:30px 20px}
+.g-badge{margin:0 auto 18px}
+.g-title{font-weight:600;font-size:18px;color:var(--oliveD);margin-bottom:8px}
+.g-copy{font-weight:300;font-size:15px;color:var(--ink);max-width:420px;margin:0 auto;line-height:1.55}
+.seals{display:flex;justify-content:center;gap:28px;margin-top:20px;font-weight:400;font-size:13px;color:var(--ink);letter-spacing:.04em}
+
+/* ===== FAQ ===== */
+.faq-list{max-width:680px;margin:36px auto 0;display:flex;flex-direction:column;gap:0}
+.faq-item{border-bottom:1px solid rgba(189,162,131,.3)}
+.faq-q{display:flex;align-items:center;justify-content:space-between;padding:20px 0;cursor:pointer;font-weight:500;font-size:16px;color:var(--oliveD)}
+.faq-q::after{content:"+";font-family:'Cor';font-size:26px;color:var(--terra);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-item.open .faq-a{max-height:300px}
+.faq-a p{font-weight:300;font-size:15px;color:var(--ink);padding:0 0 20px;line-height:1.55}
+
+/* ===== BIO ===== */
+.bio{display:flex;gap:40px;align-items:flex-start;margin-top:36px}
+.bio-img{flex-shrink:0;width:300px;border-radius:12px;overflow:hidden;border:1px solid rgba(189,162,131,.3)}
+.bio-img img{width:100%;object-fit:cover}
+.bio-text h3{font-family:'Cor';font-weight:500;font-size:30px;color:var(--oliveD);margin-bottom:6px}
+.bio-text .handle{font-weight:500;font-size:14px;color:var(--roseD);margin-bottom:16px}
+.bio-text p{font-weight:300;font-size:15px;color:var(--ink);line-height:1.6;margin-bottom:12px}
+
+/* ===== FOOTER ===== */
+.footer{text-align:center;padding:36px 40px;background:var(--olive);color:rgba(244,239,230,.7);font-size:13px;letter-spacing:.04em}
+.footer .flogo{font-family:'Cor';font-weight:500;font-size:24px;color:var(--offD);margin-bottom:6px}
+.footer a{color:var(--roseL)}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px){
+  .header{display:none}
+  .hero{padding:50px 20px 40px}
+  .hero h1{font-size:32px}
+  .hero-sub{font-size:15px}
+  .hero-mosaic{margin-top:34px}
+  .section{padding:44px 20px}
+  .sh{font-size:28px}
+  .ssub{font-size:15px}
+  .stag{font-size:12px}
+  .gallery{grid-template-columns:repeat(2,1fr);gap:10px}
+  .gcard .gname h3{font-size:18px}
+  .for-grid{grid-template-columns:1fr;gap:12px}
+  .test-grid{grid-template-columns:1fr;gap:14px}
+  .play-btn{width:50px;height:50px;font-size:18px}
+  .bio{flex-direction:column;gap:24px}
+  .bio-img{width:100%;max-width:100%}
+  .offer-wrap{max-width:100%}
+  .offer-box{padding:30px 22px}
+  .price-new{font-size:40px}
+  .price-old{font-size:16px}
+  .seals{flex-direction:column;gap:10px;align-items:center}
+  .marquee-inner span{font-size:14px;margin:0 16px}
+  .mod-item{flex-direction:column;gap:12px}
+  .footer{padding:28px 20px}
+}
+</style>
+<!-- Utmify Pixel -->
+<script>
+  window.pixelId = "6a023d2e3700a6d56e513780";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+  document.head.appendChild(a);
+</script>
+
+<!-- Utmify UTMs -->
 <script
   src="https://cdn.utmify.com.br/scripts/utms/latest.js"
   data-utmify-prevent-xcod-sck
@@ -11,854 +219,293 @@
   async
   defer
 ></script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Caminhada com Deus — Seu Plano Personalizado</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --cream:#F5F0E5;
-    --cream-card:#FBF8F1;
-    --ink:#3A3226;
-    --ink-soft:#7A6F5C;
-    --gold:#B4823F;
-    --gold-dark:#9C6F34;
-    --gold-light:#D9B77C;
-    --sage:#7E9370;
-    --whatsapp:#74B75B;
-    --line:#E6DDC7;
-    --warning-red:#B5533E;
-    --warning-bg:#EFE2C8;
-  }
-  *{box-sizing:border-box;}
-  html,body{margin:0;padding:0;overflow-x:hidden;max-width:100%;}
-  body{
-    background-color:var(--cream);
-    background-image:radial-gradient(rgba(59,50,38,0.05) 1px, transparent 1px);
-    background-size:14px 14px;
-    color:var(--ink);
-    font-family:'Montserrat',sans-serif;
-    min-height:100vh;
-    line-height:1.55;
-    word-wrap:break-word;
-    overflow-wrap:break-word;
-  }
-  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:700;color:var(--ink);margin:0 0 12px;}
-  h2{font-size:26px;line-height:1.28;font-weight:700;}
-  p{margin:0 0 12px;}
-
-  /* Barra de progresso fixa no topo (mesma posição do concorrente) */
-  .topbar{position:fixed;top:0;left:0;width:100%;height:5px;background:var(--line);z-index:50;}
-  .topbar-fill{height:100%;width:0%;background:var(--gold);transition:width .4s ease;}
-
-  .page{max-width:560px;margin:0 auto;padding:34px 20px 70px;}
-
-  .back-link{
-    display:inline-flex;align-items:center;gap:6px;background:none;border:none;cursor:pointer;
-    color:var(--ink-soft);font-family:'Montserrat',sans-serif;font-size:14px;padding:0;margin-bottom:18px;
-  }
-  .back-link:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
-
-  .logo-block{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:6px;margin:0 0 26px;opacity:.6;}
-  .logo-block svg{width:13px;height:13px;flex-shrink:0;}
-  .logo-block span{font-family:'Montserrat',sans-serif;font-weight:500;font-size:10.5px;letter-spacing:.3px;color:var(--ink-soft);}
-
-  .eyebrow{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold-dark);font-weight:700;margin-bottom:8px;}
-  .subtitle{color:var(--ink-soft);font-size:14.5px;margin-bottom:6px;}
-
-  /* Opções em linha (usadas em gênero) */
-  .options-row{display:flex;flex-direction:column;gap:12px;margin-top:20px;}
-  .option-row{
-    display:flex;align-items:center;gap:14px;background:var(--cream-card);
-    border:1px solid var(--line);border-radius:14px;padding:17px 18px;
-    font-family:'Montserrat',sans-serif;font-size:15px;color:var(--ink);
-    cursor:pointer;transition:border-color .2s, transform .12s;text-align:left;
-  }
-  .option-row:hover{border-color:var(--gold-light);}
-  .option-row:active{transform:scale(0.98);}
-  .option-row:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
-  .option-row .icon{font-size:19px;color:var(--gold);flex-shrink:0;}
-
-  /* Opções tipo rádio (usadas em fé, tentativas, emocional, identidade) */
-  .options-radio{display:flex;flex-direction:column;gap:12px;margin-top:20px;}
-  .option-radio{
-    display:flex;align-items:center;gap:14px;background:var(--cream-card);
-    border:1px solid var(--line);border-radius:14px;padding:16px 18px;
-    font-family:'Montserrat',sans-serif;font-size:14.5px;color:var(--ink);
-    cursor:pointer;transition:border-color .2s, transform .12s;text-align:left;
-  }
-  .option-radio:hover{border-color:var(--gold-light);}
-  .option-radio:active{transform:scale(0.98);}
-  .option-radio:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
-  .option-radio .circle{width:17px;height:17px;border:1.5px solid var(--gold);border-radius:50%;flex-shrink:0;}
-
-  /* Grid de idade com placeholders de foto */
-  .age-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px;}
-  .age-card{border-radius:14px;overflow:hidden;border:1px solid var(--line);cursor:pointer;background:var(--cream-card);transition:border-color .2s, transform .12s;}
-  .age-card:hover{border-color:var(--gold-light);}
-  .age-card:active{transform:scale(0.98);}
-  .age-photo{
-    aspect-ratio:1/1;background:linear-gradient(150deg,#ECE3CC,#DED0AC);
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
-    color:var(--ink-soft);
-  }
-  .age-photo svg{width:38px;height:38px;opacity:.55;}
-  .age-photo small{font-size:9.5px;letter-spacing:.3px;opacity:.7;text-align:center;padding:0 8px;}
-  .age-label{padding:10px;text-align:center;font-family:'Cormorant Garamond',serif;font-size:19px;}
-
-  .btn-primary{
-    width:100%;background:var(--gold);color:#fff;border:none;border-radius:12px;
-    padding:16px 18px;font-family:'Montserrat',sans-serif;font-weight:600;font-size:14.5px;
-    letter-spacing:.3px;cursor:pointer;margin-top:14px;transition:background .2s, transform .12s;
-  }
-  .btn-primary:hover{background:var(--gold-dark);}
-  .btn-primary:active{transform:scale(0.98);}
-  .btn-primary:disabled{opacity:.45;cursor:not-allowed;}
-  .btn-primary:focus-visible{outline:2px solid var(--ink);outline-offset:2px;}
-
-  .btn-secondary{
-    width:100%;background:transparent;border:1px solid var(--line);color:var(--ink);
-    border-radius:12px;padding:14px 16px;font-family:'Montserrat',sans-serif;font-weight:500;
-    font-size:14px;cursor:pointer;
-  }
-
-  @keyframes pulse{
-    0%{box-shadow:0 0 0 0 rgba(180,130,63,.55);}
-    70%{box-shadow:0 0 0 14px rgba(180,130,63,0);}
-    100%{box-shadow:0 0 0 0 rgba(180,130,63,0);}
-  }
-  .btn-pulse{animation:pulse 2s infinite;}
-  @media (prefers-reduced-motion: reduce){ .btn-pulse{animation:none;} }
-
-  .bullets{list-style:none;padding:0;margin:16px 0;display:flex;flex-direction:column;gap:10px;}
-  .bullets li{display:flex;gap:10px;font-size:14px;}
-  .bullets li .tick{color:var(--sage);flex-shrink:0;}
-
-  .yn-row{display:flex;gap:10px;margin-top:20px;}
-  .yn-row button{flex:1;margin-top:0;}
-
-  input[type=text]{
-    width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:12px;
-    font-family:'Montserrat',sans-serif;font-size:15px;color:var(--ink);background:#fff;margin-top:8px;
-  }
-  input[type=text]:focus{outline:2px solid var(--gold-light);border-color:var(--gold-light);}
-
-  .hero-photo{width:100%;border-radius:14px;display:block;margin:18px 0;object-fit:cover;max-height:380px;}
-  .bridge-photo{width:100%;border-radius:14px;display:block;margin:18px 0;object-fit:cover;max-height:260px;}
-  .callout-photo{width:96px;height:96px;object-fit:contain;display:block;margin:0 auto 12px;}
-  .bonus-header-photo{width:44px;height:44px;object-fit:contain;vertical-align:middle;margin-right:8px;}
-
-  /* Placeholders de imagem (bridges, loading) — ainda usados onde não há foto real */
-  .img-placeholder{
-    width:100%;border-radius:14px;background:linear-gradient(155deg,#ECE3CC,#DBCB9E);
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
-    margin:18px 0;color:var(--ink-soft);text-align:center;padding:26px 16px;
-  }
-  .img-placeholder svg{width:64px;height:64px;opacity:.55;}
-  .img-placeholder small{font-size:11px;max-width:260px;}
-  .img-placeholder.tall{min-height:210px;}
-  .img-placeholder.wide{min-height:150px;}
-
-  /* Grid de duas colunas (bridge soltar) */
-  .bridge-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin:18px 0;}
-  .bridge-grid .b-item{display:flex;gap:9px;font-size:13.3px;line-height:1.4;}
-  .bridge-grid .b-item .em{font-size:17px;flex-shrink:0;}
-
-  /* Callout (bridge bíblico) */
-  .callout{background:var(--cream-card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:16px 0;font-size:13.8px;color:var(--ink-soft);}
-
-  /* Loading */
-  .loading-list{list-style:none;padding:0;margin:22px 0;display:flex;flex-direction:column;gap:12px;}
-  .loading-list li{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink-soft);opacity:.3;transition:opacity .3s ease;}
-  .loading-list li.done{opacity:1;color:var(--ink);}
-  .loading-list li .chk{
-    width:20px;height:20px;border-radius:50%;background:var(--sage);color:#fff;
-    display:flex;align-items:center;justify-content:center;font-size:11px;flex-shrink:0;opacity:0;transition:opacity .25s ease;
-  }
-  .loading-list li.done .chk{opacity:1;}
-  .social-proof{font-size:13.5px;color:var(--ink-soft);text-align:center;margin-top:6px;}
-  hr.rule{border:none;border-top:1px solid var(--line);margin:20px 0;}
-
-  /* Depoimentos */
-  .testi-block{margin-bottom:24px;}
-  .testi-label{font-family:'Cormorant Garamond',serif;font-size:18px;margin-bottom:10px;}
-  .chat-bubble{background:var(--whatsapp);color:#fff;border-radius:14px;padding:14px 16px;font-size:13.6px;}
-  .chat-bubble .meta{display:flex;justify-content:flex-end;gap:5px;margin-top:9px;font-size:11px;opacity:.85;}
-
-  /* Sales page */
-  .warn-banner{
-    position:sticky;top:0;z-index:60;
-    background:var(--warning-red);color:#fff;text-align:center;font-size:13px;font-weight:600;
-    padding:10px 16px;margin:-34px -20px 26px;
-  }
-  .warn-box{background:var(--warning-bg);border-radius:12px;padding:14px 16px;font-size:13.5px;color:var(--ink);margin:16px 0;}
-
-  .timer-badge{
-    display:inline-block;background:var(--gold);color:#fff;font-size:11.5px;font-weight:700;
-    letter-spacing:.5px;padding:7px 16px;border-radius:20px;margin-bottom:14px;
-  }
-  .timer-big{font-family:'Cormorant Garamond',serif;font-size:44px;text-align:center;margin:4px 0;}
-  .timer-wrap{text-align:center;}
-  .timer-sub{text-align:center;font-size:13px;color:var(--ink-soft);margin-bottom:10px;}
-  .price-row{text-align:center;margin:16px 0 4px;}
-  .price-old{color:var(--ink-soft);text-decoration:line-through;font-size:16px;margin-right:8px;}
-  .price-new{color:var(--ink);font-size:36px;font-weight:600;font-family:'Cormorant Garamond',serif;}
-  .price-note{text-align:center;font-size:12.5px;color:var(--ink-soft);margin-bottom:6px;}
-  .lock-note{text-align:center;font-size:12px;color:var(--ink-soft);margin-top:12px;}
-
-  .audio-player{
-    display:flex;align-items:center;gap:12px;background:var(--cream-card);border:1px solid var(--line);
-    border-radius:12px;padding:12px 16px;margin:14px 0;
-  }
-  .audio-player button{
-    width:34px;height:34px;border-radius:50%;background:var(--gold);border:none;color:#fff;
-    font-size:13px;cursor:pointer;flex-shrink:0;display:flex;align-items:center;justify-content:center;
-  }
-  .audio-player .track{flex:1;height:4px;background:var(--line);border-radius:4px;position:relative;overflow:hidden;}
-  .audio-player .track .fill{position:absolute;left:0;top:0;height:100%;width:0%;background:var(--gold);transition:width .2s;}
-  .audio-player .time{font-size:11.5px;color:var(--ink-soft);flex-shrink:0;}
-
-  .phones-row{display:flex;gap:10px;justify-content:center;margin:20px 0;overflow-x:auto;padding:4px 0;}
-  .phone{
-    width:118px;flex-shrink:0;background:#fff;border:6px solid var(--ink);border-radius:22px;
-    padding:8px;font-size:8px;color:var(--ink);height:230px;overflow:hidden;
-  }
-  .phone .ph-head{font-weight:700;font-size:9px;margin-bottom:6px;}
-  .phone .ph-tag{background:var(--gold);color:#fff;display:inline-block;padding:2px 6px;border-radius:6px;font-size:7px;margin-bottom:5px;}
-  .phone .ph-line{background:var(--line);height:5px;border-radius:3px;margin-bottom:4px;}
-  .phone .ph-line.short{width:60%;}
-  .phone .ph-ring{width:40px;height:40px;border-radius:50%;border:4px solid var(--gold);margin:10px auto;}
-  .phone .ph-btn{background:var(--gold);color:#fff;text-align:center;border-radius:6px;padding:5px;font-size:7px;margin-top:6px;}
-
-  /* Bônus grid 2 colunas */
-  .bonus-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0;}
-  .bonus-card{background:var(--cream-card);border:1px solid var(--line);border-radius:12px;padding:14px;}
-  .bonus-card .b-icon{font-size:18px;margin-bottom:6px;}
-  .bonus-card .b-title{font-size:13px;font-weight:600;margin-bottom:4px;font-family:'Cormorant Garamond',serif;font-size:16px;}
-  .bonus-card .b-desc{font-size:11.5px;color:var(--ink-soft);margin-bottom:6px;}
-  .bonus-card .b-price{font-size:11.5px;}
-  .bonus-card .b-price .old{text-decoration:line-through;color:var(--ink-soft);margin-right:4px;}
-  .bonus-card .b-price .free{color:var(--sage);font-weight:700;}
-  .bonus-total{text-align:center;font-size:14.5px;margin:18px 0;}
-  .bonus-total b{color:var(--gold-dark);}
-
-  /* Especialista */
-  .specialist-block{background:var(--cream-card);border:1px solid var(--line);border-radius:16px;padding:24px 20px;margin:26px 0;text-align:center;}
-  .specialist-photo{
-    width:88px;height:88px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(150deg,#ECE3CC,#DBCB9E);
-    display:flex;align-items:center;justify-content:center;color:var(--ink-soft);
-  }
-  .specialist-photo svg{width:34px;height:34px;opacity:.55;}
-  .specialist-block h3{font-size:19px;margin-bottom:8px;}
-  .specialist-name{font-weight:700;font-size:14.5px;margin-bottom:6px;}
-  .specialist-bio{font-size:13.3px;color:var(--ink-soft);}
-  .specialist-quote{font-style:italic;font-size:13.5px;color:var(--ink);margin-top:12px;}
-
-  .guarantee{border:1px dashed var(--gold-light);border-radius:14px;padding:22px;text-align:center;margin:22px 0;}
-  .guarantee .circle-num{
-    width:88px;height:88px;border:2px solid var(--gold);border-radius:50%;margin:0 auto 12px;
-    display:flex;flex-direction:column;align-items:center;justify-content:center;
-  }
-  .guarantee .circle-num .n{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;line-height:1;}
-  .guarantee .circle-num .l{font-size:8px;letter-spacing:.4px;text-transform:uppercase;color:var(--ink-soft);}
-  .guarantee h3{font-size:18px;}
-  .guarantee p{font-size:13px;color:var(--ink-soft);margin:0;}
-
-  .faq-item{border-bottom:1px solid var(--line);}
-  .faq-q{
-    width:100%;text-align:left;background:none;border:none;padding:15px 2px;font-family:'Montserrat',sans-serif;
-    font-weight:500;font-size:14px;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;
-  }
-  .faq-q .plus{color:var(--gold);font-size:17px;}
-  .faq-a{max-height:0;overflow:hidden;font-size:13.3px;color:var(--ink-soft);transition:max-height .25s ease;}
-  .faq-a p{padding:0 2px 15px;margin:0;}
-  .faq-item.open .faq-a{max-height:220px;}
-
-  .placeholder-note{
-    background:#FBE9D8;border:1px dashed var(--gold);border-radius:10px;padding:12px 14px;
-    font-size:11.5px;color:#8A5A22;margin-top:18px;
-  }
-
-  /* Segurança para telas bem estreitas — evita texto colado na borda */
-  @media (max-width:420px){
-    .page{padding-left:16px;padding-right:16px;}
-    .age-grid, .bonus-grid, .bridge-grid{grid-template-columns:1fr;}
-    .timer-big{font-size:36px;}
-    .price-new{font-size:30px;}
-    h2{font-size:22px;}
-  }
-</style>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "xs928i7pu9");
+</script>
 </head>
 <body>
 
-<div class="topbar"><div class="topbar-fill" id="topbarFill"></div></div>
+<!-- TICKER -->
+<div class="ticker"><div class="ticker-inner">
+<span><b class="star">✦</b> Lote zero · apenas 60 vagas</span>
+<span><b class="star">✦</b> Lote zero · apenas 60 vagas</span>
+<span><b class="star">✦</b> Lote zero · apenas 60 vagas</span>
+<span><b class="star">✦</b> Lote zero · apenas 60 vagas</span>
+<span><b class="star">✦</b> Lote zero · apenas 60 vagas</span>
+<span><b class="star">✦</b> Lote zero · apenas 60 vagas</span>
+<span><b class="star">✦</b> Lote zero · apenas 60 vagas</span>
+<span><b class="star">✦</b> Lote zero · apenas 60 vagas</span>
+</div></div>
 
-<div class="page">
-  <button class="back-link" id="backBtn" hidden>← Voltar</button>
-  <div class="logo-block" id="logoBlock">
-    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="21" y="6" width="6" height="36" rx="3" fill="#B4823F"/>
-      <rect x="10" y="17" width="28" height="6" rx="3" fill="#D9B77C"/>
-    </svg>
-    <span>Caminhada com Deus</span>
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">
+    <span class="logo-mark serif">Coleção Eternizar</span>
+    <span class="logo-sub">por @lacosecaprichoss</span>
   </div>
-  <div id="stepContent"></div>
-</div>
+  <a href="#oferta" class="btn btn-cta">Garantir minha vaga</a>
+</header>
 
-<script>
-/* ======================================================
-   DADOS POR ÁREA (as 6 dores)
-   ====================================================== */
-const AREAS = {
-  corpo: {
-    label:"Meu corpo e minha saúde", emoji:"💪", dorRef:"sua saúde",
-    bridgeDor:`Você já tentou de tudo — dieta, academia, força de vontade — e sempre volta pro mesmo lugar, cansada.<br><br>Não é falta de disciplina. É que ninguém te ensinou a cuidar do corpo <em>e</em> da alma ao mesmo tempo.<br><br>E se emagrecer não fosse sobre se punir, mas sobre se entregar?`,
-    bonusIcon:"🌿", bonusTitle:"Detox de Purificação de 7 dias",
-    bonusDesc:"Guia simples pra preparar corpo e espírito antes dos 40 dias.", bonusValue:"37",
-    testimonial:"Comecei buscando emagrecer. Fiquei pela paz. Perdi peso sem nem perceber — mas o que mudou mesmo foi minha relação com Deus.",
-    testName:"Camila"
-  },
-  casamento: {
-    label:"Meu casamento ou relacionamento", emoji:"💑", dorRef:"seu casamento",
-    bridgeDor:`Você reza pelo seu casamento há tanto tempo que às vezes nem sabe se Deus ainda está ouvindo.<br><br>A distância dói mais do que você mostra pra qualquer pessoa.<br><br>Mas restauração quase sempre começa num coração antes de começar numa circunstância — no seu.`,
-    bonusIcon:"🙏", bonusTitle:"Guia de Oração pelo Casal",
-    bonusDesc:"Intenções específicas pra orar pelo seu relacionamento a cada semana.", bonusValue:"27",
-    testimonial:"Orei 40 dias sem meu marido saber. No fim, ele perguntou o que tinha mudado em mim. A resposta era: tudo.",
-    testName:"Renata"
-  },
-  filhos: {
-    label:"Meus filhos e minha família", emoji:"👨‍👩‍👧", dorRef:"seus filhos",
-    bridgeDor:`Você se preocupa com seus filhos de um jeito que ninguém enxerga — o que eles veem, quem eles seguem, quem estão se tornando.<br><br>Você não controla tudo. Mas pode cobrir cada um deles em oração, todos os dias.`,
-    bonusIcon:"📔", bonusTitle:"Diário de Intercessão pelos Filhos",
-    bonusDesc:"Espaço pra registrar o que você tem orado por cada filho.", bonusValue:"27",
-    testimonial:"Eu não conseguia mudar meus filhos. Consegui mudar minhas orações por eles. Hoje durmo em paz.",
-    testName:"Adriana"
-  },
-  financas: {
-    label:"Minhas finanças e meu trabalho", emoji:"💰", dorRef:"suas finanças",
-    bridgeDor:`A conta não fecha, a ansiedade cresce, e trabalhar mais nunca parece o bastante.<br><br>Isso não é sobre ficar rica da noite pro dia — é sobre trocar a ansiedade por sabedoria pra próxima decisão.`,
-    bonusIcon:"💰", bonusTitle:"Guia de Sabedoria Financeira à Luz da Bíblia",
-    bonusDesc:"Princípios práticos de provisão, contentamento e planejamento.", bonusValue:"27",
-    testimonial:"A ansiedade com dinheiro sumiu antes da situação mudar. Ganhei clareza pra decisões que eu vinha adiando.",
-    testName:"Patrícia"
-  },
-  proposito: {
-    label:"Meu propósito e direção", emoji:"🎯", dorRef:"seu propósito",
-    bridgeDor:`Você vê outras pessoas seguindo em frente e se pergunta se ficou pra trás — ou se ainda existe um plano pra sua vida.<br><br>Clareza não vem de comparar sua vida com a de mais ninguém. Vem de 40 dias caminhando na direção certa.`,
-    bonusIcon:"🎯", bonusTitle:"Guia de Clareza e Propósito",
-    bonusDesc:"Perguntas guiadas pra refletir sobre seus próximos passos.", bonusValue:"27",
-    testimonial:"Passei anos me perguntando pra quê estou aqui. Em 40 dias não recebi um mapa — recebi paz pra andar um passo de cada vez.",
-    testName:"Juliana"
-  },
-  solidao: {
-    label:"Minha solidão e paz interior", emoji:"🕊️", dorRef:"sua paz interior",
-    bridgeDor:`Às vezes você está cercada de gente e ainda se sente completamente sozinha.<br><br>A casa fica quieta, a mente não para, e falta alguém com quem simplesmente estar.<br><br>E se a presença que te falta pudesse ser encontrada em cada caminhada?`,
-    bonusIcon:"🕊️", bonusTitle:"Guia de Presença e Quietude",
-    bonusDesc:"Práticas simples pra sentir companhia mesmo nos dias mais quietos.", bonusValue:"27",
-    testimonial:"Morava sozinha e me sentia mais sozinha ainda. Aprendi a caminhar acompanhada — por Deus — todos os dias.",
-    testName:"Beatriz"
-  }
-};
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="stars">
+      <span>★ ★ ★ ★ ★</span>
+      <em>+3.000 alunas transformadas</em>
+    </div>
+    <h1 class="serif">Aprenda peças em aramado <em>inéditas</em>, extremamente rentáveis e fáceis de fazer</h1>
+    <p class="hero-sub">Tiaras, grinaldas e acessórios que <strong>ninguém na sua região faz</strong> — com passo a passo completo pra você criar, precificar e vender com lucro de verdade.</p>
+    <a href="#oferta" class="btn btn-cta">Quero entrar no lote zero · 60 vagas</a>
+    <p class="hero-badge">Acesso imediato após a compra · Garantia de 7 dias</p>
+  </div>
+  <div class="hero-mosaic">
+    <img src="img/hero-mosaico-final.jpg" alt="Danielle Salvador - Coleção Eternizar">
+  </div>
+</section>
 
-const GENERAL_TESTIMONIALS = [
-  {label:"Quem encontrou mais leveza 🙏", name:"Fernanda", text:"Hoje terminei o plano. As mudanças não foram só no meu corpo ou na minha rotina — foram na minha fé. Sinto a presença de Deus até nas coisas simples."},
-  {label:"Quem voltou a se sentir forte 💪", name:"Larissa", text:"22:14 e eu ainda caminhando, ainda orando. Nunca pensei que 40 dias passariam tão rápido — nem que eu ia sentir tanta falta quando acabasse."}
-];
+<!-- MARQUEE -->
+<div class="marquee"><div class="marquee-inner">
+<span>Peças inéditas</span><span class="dot">●</span>
+<span>Extremamente rentáveis</span><span class="dot">●</span>
+<span>Fáceis de fazer</span><span class="dot">●</span>
+<span>6 aulas em vídeo</span><span class="dot">●</span>
+<span>Bônus de precificação</span><span class="dot">●</span>
+<span>Lista de fornecedores</span><span class="dot">●</span>
+<span>Peças inéditas</span><span class="dot">●</span>
+<span>Extremamente rentáveis</span><span class="dot">●</span>
+<span>Fáceis de fazer</span><span class="dot">●</span>
+<span>6 aulas em vídeo</span><span class="dot">●</span>
+<span>Bônus de precificação</span><span class="dot">●</span>
+<span>Lista de fornecedores</span><span class="dot">●</span>
+</div></div>
 
-/* Foto ainda é placeholder — nome já atualizado. Ajuste a bio/frase se quiser algo mais específico da história dela */
-const ESPECIALISTA = {
-  nome:"Jack Lira",
-  bio:"Jack Lira é criadora de conteúdo cristão e responsável por levar a Caminhada com Deus a milhares de mulheres — unindo fé, movimento e cuidado interior em um só lugar.",
-  frase:"Eu vivi cada uma dessas caminhadas antes de te convidar pra viver a sua. Vem comigo."
-};
+<!-- GALLERY -->
+<section class="section section-bg">
+  <p class="stag">O que você vai aprender a criar</p>
+  <h2 class="sh serif">Peças que <em>encantam</em> e vendem rápido</h2>
+  <p class="ssub">Cada peça foi pensada pra ter alto valor percebido, custo acessível e técnica que você domina em poucas horas.</p>
+  <div class="gallery">
+    <div class="gcard">
+      <img src="img/tiara-florescer.png" alt="Tiara Florescer" loading="lazy">
+      <div class="gname"><h3 class="serif">Tiara Florescer</h3></div>
+    </div>
+    <div class="gcard">
+      <img src="img/grinalda-bride.png" alt="Grinalda Bride" loading="lazy">
+      <div class="gname"><h3 class="serif">Grinalda Bride</h3></div>
+    </div>
+    <div class="gcard">
+      <img src="img/porta-coque-floral.png" alt="Porta Coque Floral" loading="lazy">
+      <div class="gname"><h3 class="serif">Porta Coque Floral</h3></div>
+    </div>
+    <div class="gcard">
+      <img src="img/presilha-isa.png" alt="Presilha Isa" loading="lazy">
+      <div class="gname"><h3 class="serif">Presilha Isa</h3></div>
+    </div>
+    <div class="gcard">
+      <img src="img/tiara-clara.png" alt="Tiara Clara" loading="lazy" class="obj-clara">
+      <div class="gname"><h3 class="serif">Tiara Clara</h3></div>
+    </div>
+    <div class="gcard">
+      <img src="img/laco-maya.png" alt="Laço Maya" loading="lazy">
+      <div class="gname"><h3 class="serif">Laço Maya</h3></div>
+    </div>
+  </div>
+</section>
 
-/* ======================================================
-   ESTADO E SEQUÊNCIA
-   ====================================================== */
-let state = { genero:null, idade:null, area:null, nome:"" };
-const SEQUENCE = ["landing","genero","idade","fe","area","bridgeDor","bridgeSoltar","tentativas","bridgeMecanismo","emocional","identidade","bridgeBiblico","nome","loading","depoimentos","sales"];
-const PROGRESS_STEPS = ["genero","idade","fe","area","bridgeDor","bridgeSoltar","tentativas","bridgeMecanismo","emocional","identidade","bridgeBiblico","nome"];
-let idx = 0;
+<!-- PRA QUEM É -->
+<section class="section">
+  <p class="stag">Pra quem é</p>
+  <h2 class="sh serif">Isso aqui é pra você que…</h2>
+  <div class="for-grid">
+    <div class="for-card">
+      <h3 class="serif">Quer começar no artesanato</h3>
+      <p>Nunca fez uma peça em aramado, mas sonha em criar algo lindo e rentável com as próprias mãos. O passo a passo parte do zero.</p>
+    </div>
+    <div class="for-card">
+      <h3 class="serif">Já faz artesanato e quer inovar</h3>
+      <p>Sente que precisa de peças novas, diferentes, que ninguém na sua região oferece — pra atrair cliente novo e sair do "mais do mesmo".</p>
+    </div>
+    <div class="for-card">
+      <h3 class="serif">Quer faturar de verdade</h3>
+      <p>Está cansada de vender barato e não ver lucro. Quer aprender a precificar certo e criar peças com alto valor percebido.</p>
+    </div>
+    <div class="for-card">
+      <h3 class="serif">Quer se destacar na região</h3>
+      <p>Quer virar referência em peças sofisticadas e exclusivas, sem concorrência, com clientes que pagam o que a sua arte vale.</p>
+    </div>
+  </div>
+</section>
 
-const stepContent = document.getElementById("stepContent");
-const topbarFill = document.getElementById("topbarFill");
-const backBtn = document.getElementById("backBtn");
-const logoBlock = document.getElementById("logoBlock");
+<!-- O QUE VOCÊ RECEBE -->
+<section class="section section-bg">
+  <p class="stag">O que vem no curso</p>
+  <h2 class="sh serif">Tudo que você precisa pra <em>criar e vender</em></h2>
+  <p class="ssub">Cada módulo resolve um pedaço do seu negócio — da técnica à precificação.</p>
+  <div class="mod-list">
+    <div class="mod-item">
+      <div class="mod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F7F4EF" stroke-width="2" stroke-linecap="round"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg></div>
+      <div><h3 class="serif">6 aulas em vídeo · passo a passo</h3><p>Cada peça ensinada do zero, com técnicas inéditas que você não encontra em outro lugar.</p></div>
+    </div>
+    <div class="mod-item">
+      <div class="mod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F7F4EF" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+      <div><h3 class="serif">Aula de precificação + planilha</h3><p>Pare de adivinhar preço. Aprenda a cobrar certo e veja lucro de verdade no fim do mês.</p></div>
+    </div>
+    <div class="mod-item">
+      <div class="mod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F7F4EF" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+      <div><h3 class="serif">Colorimetria</h3><p>Combinações de cores que elevam suas peças e encantam a cliente antes mesmo de provar.</p></div>
+    </div>
+    <div class="mod-item">
+      <div class="mod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F7F4EF" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/></svg></div>
+      <div><h3 class="serif">Lista de fornecedores</h3><p>Onde comprar cada material com o melhor custo-benefício, sem perder tempo pesquisando.</p></div>
+    </div>
+    <div class="mod-item">
+      <div class="mod-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F7F4EF" stroke-width="2" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+      <div><h3 class="serif">Pack do Canva para artesanato</h3><p>Templates prontos pra você criar posts, stories e catálogos profissionais sem precisar de designer.</p></div>
+    </div>
+  </div>
+</section>
 
-backBtn.addEventListener("click", ()=>{ if(idx>0){ idx--; render(SEQUENCE[idx]); } });
+<!-- DEPOIMENTOS -->
+<section class="section">
+  <p class="stag">Prova social</p>
+  <h2 class="sh serif">Quem aprendeu, <em>aprovou</em></h2>
+  <p class="ssub">Veja com seus próprios olhos o que as alunas estão dizendo.</p>
+  <div class="test-grid">
+    <a class="test-card" href="https://youtu.be/Q46p-HDOnKs" target="_blank">
+      <div class="vid-thumb"><img src="https://img.youtube.com/vi/Q46p-HDOnKs/hqdefault.jpg" alt="Depoimento 1"><span class="play-btn">▶</span></div>
+      <div class="tc-body"><span class="tc-label">Depoimento de aluna · toque pra assistir</span></div>
+    </a>
+    <a class="test-card" href="https://youtu.be/QtIY_sNvmQw" target="_blank">
+      <div class="vid-thumb"><img src="https://img.youtube.com/vi/QtIY_sNvmQw/hqdefault.jpg" alt="Depoimento 2"><span class="play-btn">▶</span></div>
+      <div class="tc-body"><span class="tc-label">Depoimento de aluna · toque pra assistir</span></div>
+    </a>
+    <a class="test-card" href="https://youtu.be/rZPNS4tdseE" target="_blank">
+      <div class="vid-thumb"><img src="https://img.youtube.com/vi/rZPNS4tdseE/hqdefault.jpg" alt="Depoimento 3"><span class="play-btn">▶</span></div>
+      <div class="tc-body"><span class="tc-label">Depoimento de aluna · toque pra assistir</span></div>
+    </a>
+  </div>
+</section>
 
-function updateChrome(stepId){
-  const pIndex = PROGRESS_STEPS.indexOf(stepId);
-  if(pIndex === -1){
-    topbarFill.style.width = "0%";
-    backBtn.hidden = true;
-  } else {
-    topbarFill.style.width = Math.round(((pIndex+1)/PROGRESS_STEPS.length)*100) + "%";
-    backBtn.hidden = false;
-  }
-  logoBlock.hidden = (stepId === "sales");
-}
+<!-- OFERTA -->
+<section class="section section-rose" id="oferta">
+  <p class="stag">Vagas limitadas</p>
+  <h2 class="sh serif">Essa condição <em>não vai durar</em></h2>
+  <p class="ssub">O Lote Zero é o menor preço que esse curso vai ter. São apenas 60 vagas — quando acabar, o valor sobe pra R$197. Não espere.</p>
+  <div class="offer-wrap">
 
-function next(){ idx++; render(SEQUENCE[idx]); }
+    <!-- LOTE ZERO -->
+    <div class="offer-box">
+      <span class="lote-tag">Lote Zero · 60 vagas</span>
+      <h3 class="offer-name serif">Coleção Eternizar</h3>
+      <p class="offer-desc">6 aulas + precificação + planilha + colorimetria + fornecedores + pack Canva</p>
+      <p class="price-old">de R$ 197,00</p>
+      <p class="price-new serif">R$ 97<small>,00</small></p>
+      <p class="price-installment">ou 12x de <strong>R$ 10,09</strong></p>
+      <p class="price-pix">à vista no PIX com desconto</p>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Vagas sendo preenchidas</span><strong>73%</strong></div>
+        <div class="progress-bar"><div class="progress-fill" style="width:73%"></div></div>
+      </div>
+      <div class="offer-cta">
+        <a href="https://pay.kiwify.com.br/us8bpKq" target="_blank" class="btn btn-cta">Quero garantir minha vaga</a>
+      </div>
+      <p class="offer-spots">Restam poucas vagas · acesso imediato</p>
+    </div>
 
-/* Ícone simples de rosto/silhueta usado nos placeholders de foto */
-const FACE_ICON = `<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="18" r="9" stroke="currentColor" stroke-width="2.2"/><path d="M8 40c2-9 9-14 16-14s14 5 16 14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>`;
-const WALK_ICON = `<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="9" r="4" stroke="currentColor" stroke-width="2.2"/><path d="M24 13v10l-6 8m6-8l7 6m-7-6l-4 6M18 40l4-9m8 9l-3-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-const BOOK_ICON = `<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 10c5-2 11-2 16 1v27c-5-3-11-3-16-1V10z" stroke="currentColor" stroke-width="2"/><path d="M40 10c-5-2-11-2-16 1v27c5-3 11-3 16-1V10z" stroke="currentColor" stroke-width="2"/></svg>`;
+    <!-- LOTE 1 (disabled) -->
+    <div class="offer-box disabled">
+      <span class="lote-tag">Lote 01 · em breve</span>
+      <h3 class="offer-name serif">Coleção Eternizar</h3>
+      <p class="offer-desc">6 aulas + precificação + planilha + colorimetria + fornecedores + pack Canva</p>
+      <p class="price-new serif" style="color:var(--champ)">R$ 197<small>,00</small></p>
+      <p class="price-installment">ou 12x de <strong>R$ 16,42</strong></p>
+    </div>
 
-function choiceOptionsHTML(className, options, withIcon){
-  return options.map((o,i)=>`
-    <button class="${className}" data-i="${i}">
-      ${withIcon ? `<span class="icon">👤</span>` : `<span class="circle"></span>`}
-      <span>${o}</span>
-    </button>`).join("");
-}
-function bindChoice(sel, onPick){
-  stepContent.querySelectorAll(sel).forEach(btn=>{
-    btn.addEventListener("click", ()=> onPick(+btn.dataset.i));
-  });
-}
+    <!-- GARANTIA -->
+    <div class="guarantee-visual">
+      <div class="g-badge">
+        <svg viewBox="0 0 120 120" width="120" height="120" fill="none">
+          <circle cx="60" cy="60" r="56" stroke="#6B6A48" stroke-width="2.5"/>
+          <circle cx="60" cy="60" r="48" stroke="#D9A89B" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="60" y="46" text-anchor="middle" font-family="'Cor',Georgia,serif" font-size="38" font-weight="600" fill="#6B6A48">7</text>
+          <text x="60" y="66" text-anchor="middle" font-family="'M',sans-serif" font-size="11" font-weight="600" letter-spacing=".12em" fill="#A98772" text-transform="uppercase">DIAS DE</text>
+          <text x="60" y="82" text-anchor="middle" font-family="'M',sans-serif" font-size="11" font-weight="600" letter-spacing=".12em" fill="#A98772" text-transform="uppercase">GARANTIA</text>
+        </svg>
+      </div>
+      <p class="g-title"><strong>Risco zero pra você.</strong></p>
+      <p class="g-copy">Se em até 7 dias você sentir que o curso não é pra você, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia. O risco é todo nosso.</p>
+    </div>
+    <div class="seals">
+      <span>🔒 Compra segura</span>
+      <span>💳 Cartão · PIX</span>
+      <span>⚡ Acesso imediato</span>
+    </div>
 
-/* ======================================================
-   RENDER PRINCIPAL
-   ====================================================== */
-function render(stepId){
-  updateChrome(stepId);
+  </div>
+</section>
 
-  switch(stepId){
+<!-- FAQ -->
+<section class="section">
+  <p class="stag">Dúvidas</p>
+  <h2 class="sh serif">Antes de entrar, deixa eu te <em>tranquilizar</em></h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Nunca fiz artesanato. Funciona pra iniciante?</div>
+      <div class="faq-a"><p>Funciona, sim. As aulas partem do zero, com passo a passo detalhado. Muitas alunas começaram sem nunca ter tocado num fio e hoje criam e vendem. Você é levada pela mão.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Já faço artesanato. Vale a pena pra mim?</div>
+      <div class="faq-a"><p>Demais. As peças são inéditas — diferentes de tudo que você encontra por aí. É a novidade que renova o seu catálogo, atrai cliente novo e te destaca na região.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Os materiais são caros ou difíceis de encontrar?</div>
+      <div class="faq-a"><p>Não. Você recebe uma lista de fornecedores com o melhor custo-benefício. Os materiais são acessíveis e fáceis de achar, e o valor percebido das peças prontas é muito superior ao custo.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Por quanto tempo tenho acesso?</div>
+      <div class="faq-a"><p>O acesso é imediato e vitalício. Você assiste e reassiste quantas vezes precisar, no seu tempo.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">E se eu não gostar?</div>
+      <div class="faq-a"><p>Você tem 7 dias de garantia. Se sentir que não é pra você, pede o reembolso direto pela plataforma, sem burocracia.</p></div>
+    </div>
+  </div>
+</section>
 
-    case "landing": {
-      stepContent.innerHTML = `
-        <h2>E se 20 minutos de caminhada por dia pudessem transformar a área da sua vida que mais pesa agora?</h2>
-        <p class="subtitle">Em poucos cliques, vamos montar seu plano personalizado de 40 dias de oração — pra sua saúde, seu casamento, seus filhos, suas finanças, seu propósito ou sua paz interior.</p>
-        <img class="hero-photo" src="jesus.jpg" alt="Jesus" />
-        <ul class="bullets">
-          <li><span class="tick">✓</span> Funciona pra qualquer fase que você está vivendo agora</li>
-          <li><span class="tick">✓</span> Só caminhar e ouvir — sem roteiro, sem culpa se errar</li>
-          <li><span class="tick">✓</span> Feito pra encaixar na vida real, não numa vida perfeita</li>
-        </ul>
-        <button class="btn-primary btn-pulse" id="start">Começar minha avaliação gratuita →</button>
-        <p class="lock-note">🎁 Bônus especiais aguardando você no final.</p>
-      `;
-      stepContent.querySelector("#start").addEventListener("click", next);
-      break;
-    }
+<!-- BIO -->
+<section class="section section-bg">
+  <p class="stag">Conheça sua mentora</p>
+  <h2 class="sh serif">A artesã por trás da <em>Coleção Eternizar</em></h2>
+  <div class="bio">
+    <div class="bio-img">
+      <img src="img/especialista.png" alt="Especialista @lacosecaprichoss" loading="lazy">
+    </div>
+    <div class="bio-text">
+      <h3 class="serif">Danielle Salvador</h3>
+      <p class="handle">@lacosecaprichoss · Artesã há 12 anos</p>
+      <p>Tenho 34 anos, sou mãe e formada em Administração de Empresas. Já passei por diversos setores, mas foi no empreendedorismo com os laços que eu realmente me encontrei.</p>
+      <p>Entrei pro artesanato depois da minha primeira gestação — e largar a rotina de CLT não foi uma decisão fácil. Mas foi a melhor coisa que eu fiz. De lá pra cá, foram muitos aprendizados, muito crescimento e muitos laços feitos à mão para clientes em todo o Brasil.</p>
+      <p>Hoje já são mais de <strong>3.000 alunas</strong> alcançadas pelo meu trabalho — mulheres que se encantaram com os laços que eu faço e que hoje também criam com esse mesmo olhar delicado e atemporal. Agora é a sua vez.</p>
+    </div>
+  </div>
+</section>
 
-    case "genero": {
-      const opts = ["Homem","Mulher","Prefiro não dizer"];
-      stepContent.innerHTML = `
-        <h2>Você é homem ou mulher?</h2>
-        <div class="options-row">${choiceOptionsHTML("option-row", opts, true)}</div>
-      `;
-      bindChoice(".option-row", (i)=>{ state.genero = opts[i]; next(); });
-      break;
-    }
+<!-- FINAL CTA -->
+<section class="section" style="text-align:center;padding-bottom:80px">
+  <h2 class="sh serif" style="margin-bottom:26px">Sua arte merece ser <em>valorizada</em></h2>
+  <a href="https://pay.kiwify.com.br/us8bpKq" target="_blank" class="btn btn-cta" style="font-size:16px;padding:18px 48px">Quero garantir minha vaga no lote zero</a>
+</section>
 
-    case "idade": {
-      const ranges = ["18–29","30–39","40–49","50+"];
-      const photos = ["age-18-29.jpg","age-30-39.jpg","age-40-49.jpg","age-50.jpg"];
-      stepContent.innerHTML = `
-        <h2>Qual é a sua idade?</h2>
-        <div class="age-grid">
-          ${ranges.map((r,i)=>`
-            <div class="age-card" data-i="${i}">
-              <div class="age-photo"><img src="${photos[i]}" alt="Faixa etária ${r}" style="width:100%;height:100%;object-fit:cover;"></div>
-              <div class="age-label">${r}</div>
-            </div>`).join("")}
-        </div>
-      `;
-      stepContent.querySelectorAll(".age-card").forEach((el,i)=>{
-        el.addEventListener("click", ()=>{ state.idade = ranges[i]; next(); });
-      });
-      break;
-    }
+<!-- FOOTER -->
+<footer class="footer">
+  <p class="flogo serif">Coleção Eternizar</p>
+  <p>por <a href="https://instagram.com/lacosecaprichoss" target="_blank">@lacosecaprichoss</a> · Todos os direitos reservados © 2026</p>
+</footer>
 
-    case "fe": {
-      const opts = [
-        "Tenho uma fé forte e ativa",
-        "Eu creio, mas tenho me sentido distante de Deus ultimamente",
-        "Estou me reconectando depois de um longo tempo afastada",
-        "Ainda estou buscando — quero sentir a presença de Deus, mas não sei como"
-      ];
-      stepContent.innerHTML = `
-        <h2>Como você descreveria seu relacionamento com Deus neste momento?</h2>
-        <div class="options-radio">${choiceOptionsHTML("option-radio", opts, false)}</div>
-      `;
-      bindChoice(".option-radio", ()=> next());
-      break;
-    }
-
-    case "area": {
-      const opts = Object.values(AREAS).map(a=> a.emoji+" "+a.label);
-      const keys = Object.keys(AREAS);
-      stepContent.innerHTML = `
-        <p class="eyebrow">A pergunta mais importante</p>
-        <h2>Qual área da sua vida mais precisa de oração agora?</h2>
-        <div class="options-row">${choiceOptionsHTML("option-row", opts, false).replace(/<span class="circle"><\/span>/g,"")}</div>
-      `;
-      stepContent.querySelectorAll(".option-row").forEach((btn,i)=>{
-        btn.addEventListener("click", ()=>{ state.area = keys[i]; next(); });
-      });
-      break;
-    }
-
-    case "bridgeDor": {
-      const a = AREAS[state.area];
-      stepContent.innerHTML = `
-        <p class="eyebrow">Antes de continuar</p>
-        <p style="font-size:15px;">${a.bridgeDor}</p>
-        <p style="margin-top:14px;font-weight:600;">É isso que você está buscando?</p>
-        <div class="yn-row">
-          <button class="btn-primary" id="ynYes" style="margin-top:0;">✅ Sim</button>
-          <button class="btn-secondary" id="ynNo">❌ Não muito</button>
-        </div>
-      `;
-      stepContent.querySelector("#ynYes").addEventListener("click", next);
-      stepContent.querySelector("#ynNo").addEventListener("click", next);
-      break;
-    }
-
-    case "bridgeSoltar": {
-      stepContent.innerHTML = `
-        <h2>E se, agora mesmo, você pudesse entregar tudo isso nas mãos de Deus?</h2>
-        <p class="subtitle">Cada uma dessas áreas pode ser tocada. E o começo pode ser tão simples quanto uma caminhada.</p>
-        <div class="bridge-grid">
-          <div class="b-item"><span class="em">💪</span> Emagrecer e cuidar do corpo, de um jeito leve</div>
-          <div class="b-item"><span class="em">🙏</span> Orar pelo casamento ou por quem ainda vai chegar</div>
-          <div class="b-item"><span class="em">👨‍👩‍👧</span> Cobrir os filhos e a família em oração</div>
-          <div class="b-item"><span class="em">💰</span> Buscar sabedoria e paz com as finanças</div>
-          <div class="b-item"><span class="em">🎯</span> Encontrar clareza pro seu propósito</div>
-          <div class="b-item"><span class="em">🕊️</span> Descansar numa paz que não depende das circunstâncias</div>
-        </div>
-        <img class="bridge-photo" src="walking-park.jpg" alt="Mulher caminhando no parque" />
-        <p style="font-weight:600;text-align:center;">É isso que você está buscando?</p>
-        <div class="yn-row">
-          <button class="btn-primary" id="ynYes" style="margin-top:0;">✅ Sim</button>
-          <button class="btn-secondary" id="ynNo">❌ Não muito</button>
-        </div>
-      `;
-      stepContent.querySelector("#ynYes").addEventListener("click", next);
-      stepContent.querySelector("#ynNo").addEventListener("click", next);
-      break;
-    }
-
-    case "tentativas": {
-      const opts = [
-        "Nunca consegui criar esse hábito",
-        "Já tentei algumas vezes, mas não segurei",
-        "Caminho de vez em quando, mas sem foco espiritual",
-        "Já tenho uma rotina, mas quero ir mais fundo"
-      ];
-      stepContent.innerHTML = `
-        <h2>Você já tentou manter uma rotina de oração ou caminhada com constância?</h2>
-        <div class="options-radio">${choiceOptionsHTML("option-radio", opts, false)}</div>
-      `;
-      bindChoice(".option-radio", ()=> next());
-      break;
-    }
-
-    case "bridgeMecanismo": {
-      const a = AREAS[state.area];
-      stepContent.innerHTML = `
-        <h2>A culpa não é sua. Sem direção, é normal não conseguir manter o hábito.</h2>
-        <p style="font-size:14.5px;">Se você já tentou orar ou caminhar com mais constância e não conseguiu, isso nunca teve relação com fé ou esforço — só faltou um caminho claro pra seguir todos os dias.</p>
-        <p style="font-size:14.5px;">Foi pra isso que a Caminhada com Deus foi criada. Você coloca o fone, sai pra caminhar, e um áudio guiado cuida do resto — te conduzindo direto sobre ${a.dorRef}.</p>
-        <ul class="bullets">
-          <li><span class="tick">✓</span> Nenhuma experiência necessária — comece de onde você está</li>
-          <li><span class="tick">✓</span> Só caminhar e ouvir — a oração acontece naturalmente</li>
-          <li><span class="tick">✓</span> Simples pra começar hoje, forte o bastante pra mudar tudo</li>
-        </ul>
-        <button class="btn-primary" id="cont">Continuar →</button>
-      `;
-      stepContent.querySelector("#cont").addEventListener("click", next);
-      break;
-    }
-
-    case "emocional": {
-      const opts = [
-        "Exausta e desconectada — de Deus e de mim mesma",
-        "Tenho momentos de fé, mas eles não duram",
-        "Me sinto bem, mas sei que falta alguma coisa",
-        "Me sinto forte e quero canalizar isso em crescimento"
-      ];
-      stepContent.innerHTML = `
-        <h2>Como você se sente espiritual e emocionalmente na maioria dos dias?</h2>
-        <div class="options-radio">${choiceOptionsHTML("option-radio", opts, false)}</div>
-      `;
-      bindChoice(".option-radio", ()=> next());
-      break;
-    }
-
-    case "identidade": {
-      const opts = [
-        "Alguém que começa o dia na presença de Deus",
-        "Alguém em paz — com Deus, com o corpo, com a vida",
-        "Alguém cuja fé se vê nas atitudes",
-        "Alguém livre do que a prendia"
-      ];
-      stepContent.innerHTML = `
-        <h2>Quem você quer se tornar nos próximos 40 dias?</h2>
-        <div class="options-radio">${choiceOptionsHTML("option-radio", opts, false)}</div>
-      `;
-      bindChoice(".option-radio", ()=> next());
-      break;
-    }
-
-    case "bridgeBiblico": {
-      const a = AREAS[state.area];
-      stepContent.innerHTML = `
-        <p class="eyebrow">Por que 40 dias</p>
-        <h2>O que suas respostas revelaram sobre você</h2>
-        <p style="font-size:14.5px;">Você carrega mais do que deveria — e mesmo assim continua tentando, na fé, na família, na vida. Isso já diz muito sobre quem você é.</p>
-        <div class="callout" style="text-align:center;">
-          <img class="callout-photo" src="bible.png" alt="Bíblia" />
-          <b><em>Na Bíblia, o número 40 marca tempos de preparo e virada: os 40 dias de Jesus no deserto, os 40 anos da caminhada de Moisés, os 40 dias de Elias até ouvir a voz de Deus. Esse número sempre representa um período de purificação e transformação.</em></b>
-        </div>
-        <p style="font-size:14.5px;">A Caminhada com Deus foi construída sobre esse princípio: 40 áudios guiados, com foco especial em ${a.dorRef}, feitos pra te acompanhar enquanto você caminha, ouve e entrega.</p>
-        <ul class="bullets">
-          <li><span class="tick">✓</span> 40 áudios guiados construídos pra sua realidade</li>
-          <li><span class="tick">✓</span> Corpo e alma se movendo juntos</li>
-          <li><span class="tick">✓</span> Sem roteiro, sem pressão — só seus passos e a voz de Deus</li>
-        </ul>
-        <button class="btn-primary" id="cont">É exatamente isso que eu preciso →</button>
-      `;
-      stepContent.querySelector("#cont").addEventListener("click", next);
-      break;
-    }
-
-    case "nome": {
-      stepContent.innerHTML = `
-        <p class="eyebrow">⭐ Quase lá!</p>
-        <h2>Qual é o seu primeiro nome?</h2>
-        <p class="subtitle">Ele vai aparecer no seu plano personalizado.</p>
-        <input type="text" id="nomeInput" placeholder="Seu primeiro nome" />
-        <button class="btn-primary" id="cont" disabled>Continuar →</button>
-      `;
-      const input = stepContent.querySelector("#nomeInput");
-      const btn = stepContent.querySelector("#cont");
-      input.addEventListener("input", ()=>{ btn.disabled = input.value.trim().length===0; });
-      btn.addEventListener("click", ()=>{ state.nome = input.value.trim(); next(); });
-      input.addEventListener("keydown", (e)=>{ if(e.key==="Enter" && input.value.trim()){ state.nome = input.value.trim(); next(); } });
-      break;
-    }
-
-    case "loading": {
-      stepContent.innerHTML = `
-        <h2>${state.nome || "Você"}, estamos preparando seu plano personalizado da Caminhada com Deus...</h2>
-        <hr class="rule">
-        <ul class="loading-list" id="loadList">
-          <li><span class="chk">✓</span> Analisando suas respostas...</li>
-          <li><span class="chk">✓</span> Identificando o que mais precisa de oração...</li>
-          <li><span class="chk">✓</span> Montando sua jornada de 40 dias...</li>
-          <li><span class="chk">✓</span> Preparando seus áudios guiados...</li>
-          <li><span class="chk">✓</span> Seu plano está pronto!</li>
-        </ul>
-        <p class="social-proof">Mais de 12.500 pessoas já começaram sua jornada da Caminhada com Deus.</p>
-        <img class="bridge-photo" src="loading-couple.jpg" alt="Casal caminhando" />
-      `;
-      const items = stepContent.querySelectorAll("#loadList li");
-      let i = 0;
-      const reveal = setInterval(()=>{
-        if(items[i]) items[i].classList.add("done");
-        i++;
-        if(i >= items.length){ clearInterval(reveal); setTimeout(next, 1000); }
-      }, 800);
-      break;
-    }
-
-    case "depoimentos": {
-      const a = AREAS[state.area];
-      stepContent.innerHTML = `
-        <h2 style="font-size:22px;">Veja o que outras pessoas estão dizendo sobre a Caminhada com Deus</h2>
-        <div class="testi-block">
-          <div class="testi-label">Quem mudou os hábitos 🌿</div>
-          <div class="chat-bubble">"${a.testimonial}"<div class="meta"><span>${a.testName}</span><span>✓✓</span></div></div>
-        </div>
-        ${GENERAL_TESTIMONIALS.map(t=>`
-          <div class="testi-block">
-            <div class="testi-label">${t.label}</div>
-            <div class="chat-bubble">"${t.text}"<div class="meta"><span>${t.name}</span><span>✓✓</span></div></div>
-          </div>
-        `).join("")}
-        <button class="btn-primary" id="cont">Acessar meu plano personalizado →</button>
-      `;
-      stepContent.querySelector("#cont").addEventListener("click", next);
-      break;
-    }
-
-    case "sales": {
-      const a = AREAS[state.area];
-      stepContent.innerHTML = `
-        <div class="warn-banner">⚠️ Não feche esta página — seu plano está pronto e esperando por você!</div>
-
-        <p class="eyebrow">Feito especialmente pra você</p>
-        <h2>${state.nome || "Você"}, esta pode ser sua única chance de destravar o plano feito com base nas suas respostas.</h2>
-        <div class="warn-box">Se você sair agora, vai perder tudo e vai ter que recomeçar do zero.</div>
-
-        <p style="font-weight:600;margin-top:18px;">✅ Com base no seu perfil, este é o seu plano:</p>
-        <ul class="bullets">
-          <li><span class="tick">✓</span> 40 caminhadas de oração guiadas — de 20 a 30 min cada</li>
-          <li><span class="tick">✓</span> Simples e progressivo, respeitando seu ritmo</li>
-          <li><span class="tick">✓</span> Funciona na esteira ou ao ar livre</li>
-          <li><span class="tick">✓</span> Construído em torno de ${a.dorRef}, sem perder as outras áreas da sua vida</li>
-          <li><span class="tick">✓</span> Movimento, fé e constância — tudo em um só lugar</li>
-          <li><span class="tick">✓</span> Acesso vitalício — compre uma vez, é seu pra sempre</li>
-        </ul>
-
-        <div class="timer-wrap">
-          <span class="timer-badge">⏰ OFERTA POR TEMPO LIMITADO</span>
-          <div class="timer-big" id="timer">04:59</div>
-        </div>
-        <p class="timer-sub">Você garantiu um desconto especial por concluir a avaliação.</p>
-
-        <div class="price-row"><span class="price-old">R$97</span><span class="price-new">R$29</span></div>
-        <p class="price-note">Pagamento único. Acesso vitalício. Sem assinaturas.</p>
-        <button class="btn-primary btn-pulse" id="ctaTop">Quero meu plano + todos os bônus por R$29 →</button>
-        <p class="lock-note">🔒 Checkout seguro · Garantia de 7 dias ou seu dinheiro de volta</p>
-
-        <h3 style="margin-top:30px;font-size:19px;">Ouça um trecho antes de decidir</h3>
-        <p class="subtitle" style="font-style:italic;">Dia 1: Entregando o coração — Abertura</p>
-        <div class="audio-player">
-          <button id="playBtn">▶</button>
-          <div class="track"><div class="fill" id="trackFill"></div></div>
-          <span class="time" id="trackTime">0:00 / 1:39</span>
-        </div>
-        <p style="font-size:13.5px;color:var(--ink-soft);">É assim que cada caminhada vai ser: guiada, pensada pra você, profundamente pessoal. Só apertar o play, colocar o fone e caminhar.</p>
-
-        <div class="phones-row">
-          <div class="phone">
-            <div class="ph-head">Boa noite, ${state.nome || "Rita"}</div>
-            <div class="ph-tag">Dia 1 de 40</div>
-            <div class="ph-line"></div><div class="ph-line short"></div>
-            <div class="ph-ring"></div>
-            <div class="ph-btn">Começar caminhada de hoje</div>
-          </div>
-          <div class="phone">
-            <div class="ph-tag">${a.dorRef}</div>
-            <div class="ph-head">Entregando o coração</div>
-            <div class="ph-line"></div><div class="ph-line"></div><div class="ph-line short"></div>
-            <div class="ph-btn">▶ Ouvir agora</div>
-          </div>
-          <div class="phone">
-            <div class="ph-head">Seu guia</div>
-            <div class="ph-line short"></div>
-            <div class="ph-line"></div><div class="ph-line"></div><div class="ph-line"></div>
-          </div>
-        </div>
-        <p style="font-size:13px;color:var(--ink-soft);text-align:center;">Tudo em um só lugar: sua caminhada diária, suas orações, seu diário e seu progresso.</p>
-
-        <div class="specialist-block">
-          <div class="specialist-photo"><img src="jack-lira.jpg" alt="Jack Lira" style="width:100%;height:100%;object-fit:cover;object-position:center 35%;border-radius:50%;"></div>
-          <h3>Quem está com você nessa caminhada</h3>
-          <div class="specialist-name">${ESPECIALISTA.nome}</div>
-          <div class="specialist-bio">${ESPECIALISTA.bio}</div>
-          <div class="specialist-quote">"${ESPECIALISTA.frase}"</div>
-        </div>
-
-        <h3 style="margin-top:8px;font-size:19px;display:flex;align-items:center;"><img class="bonus-header-photo" src="bible.png" alt="">🎁 Bônus exclusivos inclusos hoje</h3>
-        <div class="bonus-grid">
-          <div class="bonus-card"><div class="b-icon">🗺️</div><div class="b-title">Guia Inicial da Caminhada</div><div class="b-desc">Como preparar corpo e coração antes de cada sessão.</div><div class="b-price"><span class="old">R$27</span><span class="free">Grátis</span></div></div>
-          <div class="bonus-card"><div class="b-icon">⏱️</div><div class="b-title">Rastreador de Caminhada</div><div class="b-desc">Acompanhe tempo e constância a cada sessão.</div><div class="b-price"><span class="old">R$17</span><span class="free">Grátis</span></div></div>
-          <div class="bonus-card"><div class="b-icon">📔</div><div class="b-title">Diário da Caminhada</div><div class="b-desc">Registre o que Deus fala ao seu coração.</div><div class="b-price"><span class="old">R$27</span><span class="free">Grátis</span></div></div>
-          <div class="bonus-card"><div class="b-icon">${a.bonusIcon}</div><div class="b-title">${a.bonusTitle}</div><div class="b-desc">${a.bonusDesc}</div><div class="b-price"><span class="old">R$${a.bonusValue}</span><span class="free">Grátis</span></div></div>
-          <div class="bonus-card" style="grid-column:1/-1;"><div class="b-icon">🔓</div><div class="b-title">Acesso Vitalício</div><div class="b-desc">Compre uma vez. Acesso pra sempre, sem renovações.</div><div class="b-price"><span class="old">R$97</span><span class="free">Grátis</span></div></div>
-        </div>
-        <p class="bonus-total">Tudo acima vale mais de <s>R$222</s> — seu hoje por apenas <b>R$29</b>.</p>
-        <button class="btn-primary btn-pulse" id="ctaBonus">Quero meu plano + todos os bônus por R$29 →</button>
-
-        <h3 style="margin-top:30px;font-size:19px;">Resultados reais da nossa comunidade</h3>
-        <div class="testi-block">
-          <div class="testi-label">Caminhante real · Aisha</div>
-          <div class="chat-bubble">"Comecei pelo físico. Fiquei por Deus. Alguns quilos a menos, muito mais paz." <div class="meta"><span>13:25</span><span>✓✓</span></div></div>
-        </div>
-
-        <h3 style="font-size:19px;">Perguntas frequentes</h3>
-        <div id="faqList"></div>
-
-        <div class="guarantee">
-          <div class="circle-num"><span class="n">7</span><span class="l">dias</span></div>
-          <h3>Garantia de 7 dias ou seu dinheiro de volta</h3>
-          <p>Siga o plano por 7 dias. Se não sentir diferença na sua vida espiritual, devolvemos 100% do seu dinheiro. A decisão é sua. O risco é nosso.</p>
-        </div>
-
-        <div class="price-row"><span class="price-old">R$97</span><span class="price-new">R$29</span></div>
-        <p class="price-note">Pagamento único. Acesso vitalício. Comece hoje.</p>
-        <button class="btn-primary btn-pulse" id="ctaBottom">Quero meu plano + todos os bônus por R$29 →</button>
-        <p class="lock-note">🔒 Checkout seguro · Acesso imediato · Garantia de 7 dias</p>
-
-        <div class="placeholder-note">
-          ⚠️ Ainda falta ajustar: os "phones" e o player de áudio são mockups ilustrativos — troque por prints reais do produto e pelo áudio de amostra de verdade.
-        </div>
-      `;
-
-      // Countdown
-      let secs = 5*60 - 1;
-      const timerEl = stepContent.querySelector("#timer");
-      const timerInt = setInterval(()=>{
-        secs--;
-        if(secs < 0){ clearInterval(timerInt); return; }
-        const mm = String(Math.floor(secs/60)).padStart(2,"0");
-        const ss = String(secs%60).padStart(2,"0");
-        timerEl.textContent = mm+":"+ss;
-      }, 1000);
-
-      // Player mock
-      let playing = false, prog = 0;
-      const playBtn = stepContent.querySelector("#playBtn");
-      const fill = stepContent.querySelector("#trackFill");
-      const timeLabel = stepContent.querySelector("#trackTime");
-      let playInt;
-      playBtn.addEventListener("click", ()=>{
-        playing = !playing;
-        playBtn.textContent = playing ? "❚❚" : "▶";
-        if(playing){
-          playInt = setInterval(()=>{
-            prog = Math.min(100, prog+2);
-            fill.style.width = prog+"%";
-            const secsPlayed = Math.round(prog/100*99);
-            timeLabel.textContent = Math.floor(secsPlayed/60)+":"+String(secsPlayed%60).padStart(2,"0")+" / 1:39";
-            if(prog>=100){ clearInterval(playInt); playing=false; playBtn.textContent="▶"; }
-          }, 200);
-        } else {
-          clearInterval(playInt);
-        }
-      });
-
-      // FAQ
-      const FAQS = [
-        {q:"Como esse plano me ajuda espiritual e fisicamente?", a:"Cada caminhada une movimento físico e oração guiada, trabalhando corpo e fé ao mesmo tempo, sem exigir experiência prévia."},
-        {q:"Por que caminhar é tão poderoso para orar?", a:"O movimento ajuda a mente a se acalmar e focar, tornando a oração mais natural e menos mecânica."},
-        {q:"Como acesso meu plano depois da compra?", a:"Você recebe acesso imediato por link — os áudios ficam disponíveis pra ouvir quando e onde quiser."},
-        {q:"Funciona na esteira ou só ao ar livre?", a:"Funciona nos dois — o importante é o movimento, não o lugar."},
-        {q:"Por quanto tempo tenho acesso?", a:"Acesso vitalício. Você compra uma vez e pode repetir o plano quando quiser."},
-        {q:"Serve para católicas e evangélicas?", a:"Sim — a linguagem é interconfessional, focada em oração e Escritura, sem citar denominação específica."}
-      ];
-      const faqList = stepContent.querySelector("#faqList");
-      faqList.innerHTML = FAQS.map((f,i)=>`
-        <div class="faq-item" data-i="${i}">
-          <button class="faq-q">${f.q}<span class="plus">+</span></button>
-          <div class="faq-a"><p>${f.a}</p></div>
-        </div>
-      `).join("");
-      faqList.querySelectorAll(".faq-item").forEach(item=>{
-        item.querySelector(".faq-q").addEventListener("click", ()=> item.classList.toggle("open"));
-      });
-
-      // CTAs (placeholder — trocar pelo link real de checkout)
-      const CHECKOUT_URL = "https://pay.kiwify.com.br/Hs4TJHL";
-      stepContent.querySelectorAll("#ctaTop, #ctaBonus, #ctaBottom").forEach(btn=>{
-        btn.addEventListener("click", ()=>{
-          window.location.href = CHECKOUT_URL;
-        });
-      });
-      break;
-    }
-  }
-}
-
-render(SEQUENCE[0]);
-</script>
 </body>
 </html>
